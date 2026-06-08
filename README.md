@@ -6,6 +6,12 @@ A sovereign knowledge repository. A lattice for AI to walk. A map for territory 
 
 **What this is not**: A tutorial. A course. Generic advice. This is a worked example — a building you can walk through, see how it's constructed, and adapt to your own material.
 
+## Podcast
+
+Here is the episode on the podcast NotTheTao
+https://youtu.be/zgjyRVkJTZc
+
+
 ## Who This Is For
 
 You have material. Years of notes. A blog. A podcast. Work logs. A book manuscript. Training journals. Client case studies. You sense that AI could amplify what's in there, but you don't know how. You've tried ChatGPT and it gives you generic answers because it doesn't *know* your material.
